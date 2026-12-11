@@ -10,7 +10,7 @@ ViralLens is a private document Q&A application. Users can register, upload PDF/
 - **RAG:** page-aware PDF/TXT extraction, chunking, Ollama embeddings and chat generation, pgvector cosine retrieval
 - **Local deployment:** Docker Compose
 
-Read [Architecture.md](./Architecture.md) for the architecture and [complete-plan.md](./complete-plan.md) for requirements and implementation phases.
+Read [Architecture.md](./Architecture.md) for the architecture.
 
 ## Run locally with Docker Compose
 
